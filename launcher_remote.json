@@ -5,10 +5,10 @@
     "mensaje": ""
   },
   "version": {
-    "numero": "2.3.4",
-    "url": "https://github.com/FromColombia/El-Poblado-Launcher/releases/download/v2.3.4/ElPobladoRP-Launcher.exe",
-    "notas": "",
-    "sha256": "04E815380E48E49A39192EDE06A817E45E81ACD880338618E708A4AC67061355",
+    "numero": "2.4.0",
+    "url": "https://github.com/FromColombia/El-Poblado-Launcher/releases/download/v2.4.0/ElPobladoRP-Launcher.exe",
+    "notas": "Nuevas funciones y correcciones esteticos",
+    "sha256": "34587552E2B1FAB20A26CC194AEC551CF32B660230156748F86E1622C29B1AD2",
     "obligatoria": true
   },
   "autorizados": [
