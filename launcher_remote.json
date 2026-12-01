@@ -7,7 +7,7 @@
   "version": {
     "numero": "2.3.4",
     "url": "https://github.com/FromColombia/El-Poblado-Launcher/releases/download/v2.3.4/ElPobladoRP-Launcher.exe",
-    "notas": "hilay gayyyyyyyyyyyyy",
+    "notas": "",
     "sha256": "04E815380E48E49A39192EDE06A817E45E81ACD880338618E708A4AC67061355",
     "obligatoria": true
   },
@@ -18,8 +18,23 @@
       "equipo": ""
     },
     {
+      "nick": "Kendric_Winstead",
+      "rango": "Administrador",
+      "equipo": ""
+    },
+    {
       "nick": "Hilay_Shien",
       "rango": "Moderador",
+      "equipo": ""
+    },
+    {
+      "nick": "Oshley_James",
+      "rango": "Moderador",
+      "equipo": ""
+    },
+    {
+      "nick": "Atlas_Springfield",
+      "rango": "Ayudante",
       "equipo": ""
     }
   ]
