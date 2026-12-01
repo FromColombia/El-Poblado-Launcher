@@ -5,10 +5,10 @@
     "mensaje": "hilay homo"
   },
   "version": {
-    "numero": "2.3.1",
-    "url": "https://github.com/FromColombia/El-Poblado-Launcher/releases/download/v2.3.1/ElPobladoRP-Launcher.exe",
+    "numero": "2.3.2",
+    "url": "https://github.com/FromColombia/El-Poblado-Launcher/releases/download/v2.3.2/ElPobladoRP-Launcher.exe",
     "notas": "Prueba",
-    "sha256": "2B601020028E11697403ABA32B96E244D26A208FA69D7117B645044951B2B891",
+    "sha256": "881515D391786519527AE1BEA43BBCE6AB789E0C17E321D7B9B903F507D2B2D0",
     "obligatoria": true
   },
   "autorizados": []
