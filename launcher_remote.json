@@ -1,8 +1,8 @@
 {
   "noticias": [],
   "mantenimiento": {
-    "activo": true,
-    "mensaje": "hilay gay se salio del sv pq el culo lo traiciona"
+    "activo": false,
+    "mensaje": ""
   },
   "version": {
     "numero": "2.3.4",
