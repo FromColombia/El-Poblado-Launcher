@@ -11,5 +11,11 @@
     "sha256": "AD7B2B019BE2DA05F48D967E4EE02910422B91399FC4BBE2D218A09424E6D974",
     "obligatoria": true
   },
-  "autorizados": []
+  "autorizados": [
+    {
+      "nick": "Sanchez",
+      "rango": "Desarrollador",
+      "equipo": ""
+    }
+  ]
 }
