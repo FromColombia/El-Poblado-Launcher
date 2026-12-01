@@ -1,0 +1,15 @@
+{
+  "noticias": [],
+  "mantenimiento": {
+    "activo": false,
+    "mensaje": ""
+  },
+  "version": {
+    "numero": "2.3.1",
+    "url": "https://github.com/FromColombia/El-Poblado-Launcher/releases/download/v2.3.1/ElPobladoRP-Launcher.exe",
+    "notas": "Prueba",
+    "sha256": "2B601020028E11697403ABA32B96E244D26A208FA69D7117B645044951B2B891",
+    "obligatoria": true
+  },
+  "autorizados": []
+}
