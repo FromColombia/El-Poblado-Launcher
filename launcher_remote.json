@@ -5,10 +5,10 @@
     "mensaje": "hilay lo mama mal y de paso lo muerde"
   },
   "version": {
-    "numero": "2.3.2",
-    "url": "https://github.com/FromColombia/El-Poblado-Launcher/releases/download/v2.3.2/ElPobladoRP-Launcher.exe",
+    "numero": "2.3.3",
+    "url": "https://github.com/FromColombia/El-Poblado-Launcher/releases/download/v2.3.3/ElPobladoRP-Launcher.exe",
     "notas": "Prueba",
-    "sha256": "881515D391786519527AE1BEA43BBCE6AB789E0C17E321D7B9B903F507D2B2D0",
+    "sha256": "AD7B2B019BE2DA05F48D967E4EE02910422B91399FC4BBE2D218A09424E6D974",
     "obligatoria": true
   },
   "autorizados": []
