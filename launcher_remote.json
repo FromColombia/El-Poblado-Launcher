@@ -1,8 +1,8 @@
 {
   "noticias": [],
   "mantenimiento": {
-    "activo": true,
-    "mensaje": "hilay pene chiquito"
+    "activo": false,
+    "mensaje": ""
   },
   "version": {
     "numero": "2.3.4",
